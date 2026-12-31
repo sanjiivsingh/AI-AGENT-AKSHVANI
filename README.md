@@ -177,3 +177,7 @@ TAVILY_API_KEY=your_key_here
 3. **Decoupled Architecture**: State, planning, tool execution, and response synthesis remain separate modules.
 4. **Standard Protocols Over Custom Wrappers**: We adhere to the Model Context Protocol (MCP) for tool interoperability.
 5. **Continuous Verification**: Every chapter includes unit tests and acceptance criteria.
+
+## Operations & Runbook
+
+See [docs/RUNBOOK.md](docs/RUNBOOK.md) for deployment, validation, and troubleshooting procedures.
